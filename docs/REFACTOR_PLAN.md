@@ -306,7 +306,7 @@ followed, for exactly the reasons `AGENTS.md` §1/§2/§33 already state.)
 
 - **Cuberto** (`cuberto.com`) — WORK cards are muted autoplay video loops, not
   screenshots. Two-tier showreel: short clip for the hero, full clip behind
-  "watch more." → Reuse for MaCo's WORK grid (Ananta/Al Afzah/Soorath/
+  "watch more." → Reuse for MaCo's WORK grid (Al Afzah/Soorath/
   HeadGreen) and EVIDENCE's Bridge clip. Skip their invented-for-them stat
   block (15+ years, 300+ projects) — MaCo has no equivalent real numbers.
 - **Iventions** (`iventions.com`) — numbered service showcase (`01–04`, big
@@ -469,7 +469,7 @@ past the previews until I pick a direction and approve the plan.
 | Rebuild the homepage on Cuberto's structural foundation | **Superseded.** `homepage-reset` already shipped the real rebuild — `ROADMAP.md`'s "Explicitly out of scope" list now names the current 11-section architecture as the intended shape, not a placeholder. Do not rebuild again on this premise. |
 | Hero: type-driven energy "in place of the current Prism concept" | **Now done, executed as written.** Reopened 2026-08-27 by the Stage 1 hero-preview pass (this plan's own follow-up): three directions (Prism+type, type-driven-no-WebGL, Bridge-video-plate) were built on a throwaway dev route and screenshotted in both themes/mobile against measured Cuberto/Iventions/Uncommon Design/Minh Pham easing data. Type-driven-no-WebGL won — `prism-field.tsx` (`9121662`) is deleted, `open-logo.tsx` now uses an oversized ghost wordmark + `<RakingSurface>` instead. Video-plate was rejected: raw Bridge dashboard footage under `object-cover` read as generic-AI-SaaS chrome, exactly what `AI_HANDOFF.md` #8 warns against. |
 | Ground sequence: deep→paper, opposite of Cuberto's light-to-dark | **Superseded** by `df915d5`'s 5-chapter regroup. Verified via `grep -n data-ground frontend/src/components/home/*.tsx` (2026-08-27): actual order is deep (OPEN) → deep (SURFACE) → paper (WORK/CLIENTS/CAPABILITY) → deep insets (PRODUCTS media) → deep (IDENTITY) → paper (METHOD/RECORD) → deep (CLOSE) — not a clean deep-to-paper trend. |
-| WORK section: muted autoplay video-loop cards | **Scaffolding done 2026-08-27, footage still asset-blocked.** `Project.media` and `ProjectPlate`'s `ProductVideo` render path are wired (mirrors `Product`'s existing shape) — see `docs/MEDIA-GAP.md`. Only Bridge has real capture; the 4 client projects (Ananta, Al Afzah, Soorath, HeadGreen) are still `.webp` brand-mark stills and render unchanged until a project gets a real `media` value. Tracked in `docs/references/cuberto/NOTES.md`'s "Maps to MaCo" section. |
+| WORK section: muted autoplay video-loop cards | **Scaffolding done 2026-08-27, footage still asset-blocked.** `Project.media` and `ProjectPlate`'s `ProductVideo` render path are wired (mirrors `Product`'s existing shape) — see `docs/MEDIA-GAP.md`. Only Bridge has real capture; the 3 client projects (Al Afzah, Soorath, HeadGreen) are still `.webp` brand-mark stills and render unchanged until a project gets a real `media` value. Tracked in `docs/references/cuberto/NOTES.md`'s "Maps to MaCo" section. |
 | Client logo strip, numbered service pattern, section pacing | **Done** as of 2026-08-27, then **superseded 2026-08-28** — `WorkReveal`/`ClientField`/`ServicesConvergence` were retired the next day for `logo-reel.tsx`/`feature-accordion.tsx`/`summary.tsx` (see below). |
 
 **What actually happened (2026-08-28) — supersedes every row above.**

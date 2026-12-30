@@ -15,11 +15,11 @@ const evidence = [
     slug: "bridge",
   },
   {
-    image: "/media/work/ananta-nethralaya/1.webp",
-    title: "Ananta Nethralaya",
-    note: "A digital home for an eye clinic",
+    image: "/media/work/al-afzah/1.webp",
+    title: "Al Afzah",
+    note: "A website for a Qatar-based construction company",
     to: "/work/$slug",
-    slug: "ananta-nethralaya",
+    slug: "al-afzah",
   },
 ] as const;
 
@@ -126,7 +126,7 @@ export function ServiceExplorer() {
                   alt={
                     active === 0
                       ? "Bridge project board with fictional demo tasks"
-                      : "The Ananta Nethralaya website designed by MaCo"
+                      : "The Al Afzah website designed by MaCo"
                   }
                   width={1440}
                   height={960}

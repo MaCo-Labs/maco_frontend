@@ -7,7 +7,7 @@ Updated 2026-10-16. Working checkout: E:\Downloads\maco-website-v2. This ledger 
 | Area | Result | Research fit |
 | --- | --- | --- |
 | Home introduction | Company-wide headline and layered real browser/phone screens. Websites, business software and mobile categories rotate every 6.5 seconds; each return advances that category's example. No slideshow buttons or counter, per owner request. Hover, keyboard focus, hidden document, offscreen state and reduced motion suspend rotation. | Apple-style spatial continuity and physical springs; React Bits tilt concept, implemented with existing Motion. |
-| Website examples | Ananta, Al Afzah, Soorath and HeadGreen main pages. HeadGreen uses capture 2; capture 1 was a loading screen. Caption, destination and browser address match each example. | Portfolio evidence rather than a generic decorative dashboard. |
+| Website examples | Al Afzah, Soorath and HeadGreen main pages. HeadGreen uses capture 2; capture 1 was a loading screen. Caption, destination and browser address match each example. | Portfolio evidence rather than a generic decorative dashboard. |
 | Mobile examples | Driver's Diary and Bridge mobile use actual captured interfaces. | Requested Magic UI iPhone source adapted with safe screen positioning. |
 | Services / Home | Two-line service explorer with selected capabilities, relevant real evidence and direct service links. | Progressive disclosure and clear selection instead of a long equal-card catalogue. |
 | Work / Home | Asymmetric editorial collection of actual projects; five simultaneous WebGL galleries removed from the homepage. | Award-gallery references informed rhythm, hierarchy and image scale. |

@@ -35,8 +35,8 @@ and PRODUCTS-equivalent sections) and `logo-reel.tsx`.
 | Section | File | Renders today | Tier | What would upgrade it |
 |---|---|---|---|---|
 | PREVIEW | `evidence-expand.tsx` | Bridge `ProductVideo` (real capture) | 1 | Source is 1024x576 (`build-media.mjs`); frame caps growth at that width so it never upscales. Real clarity beyond that needs a 1920x1080 re-capture of Bridge — asset-blocked. |
-| SUMMARY / FeaturedWork | `summary.tsx` | Client project brand marks only (`CardMedia`, brand-mark-on-plate) | — (brand, not product media) | Real screen capture of each of the 4 client products (Ananta Nethralaya, Al Afzah, Soorath Autos, HeadGreen) would let this swap from a brand plate to an actual UI shot/loop |
-| LOGOREEL | `logo-reel.tsx` | Client brand marks only | — (brand, not product media) | Same 4 clients; this section never claimed to show product UI, so no gap to close here specifically |
+| SUMMARY / FeaturedWork | `summary.tsx` | Client project brand marks only (`CardMedia`, brand-mark-on-plate) | — (brand, not product media) | Real screen capture of each of the 3 client products (Al Afzah, Soorath Autos, HeadGreen) would let this swap from a brand plate to an actual UI shot/loop |
+| LOGOREEL | `logo-reel.tsx` | Client brand marks only | — (brand, not product media) | Same 3 clients; this section never claimed to show product UI, so no gap to close here specifically |
 | SUMMARY / ProductSummary | `summary.tsx` | Bridge `ProductVideo` (real) and Driver's Diary `ProductVideo` (brand illustration, poster only, **captioned as a stand-in** since 2026-08-27), same card grid, one path at every viewport width | 1 and 2b | Real screen capture of Driver's Diary (video ideally, poster at minimum) |
 
 The previous architecture's desktop/mobile fork for PRODUCTS (a pinned
@@ -45,14 +45,14 @@ mobile) is gone with `product-showcase.tsx` — `summary.tsx`'s `cb-cards`
 grid is the same markup at every width, so there's only one render path to
 track now, not two.
 
-**The 4 client projects** (Ananta Nethralaya, Al Afzah, Soorath Autos,
+**The 3 client projects** (Al Afzah, Soorath Autos,
 HeadGreen) have a `brand` field (logo) and, as of 2026-08-27, a `media?:
 Media` field too — `frontend/src/content/maco.ts`'s `Project` interface now
 mirrors `Product`'s shape, and `summary.tsx`'s `CardMedia` renders
 `ProductVideo` when a project's `media` is set, falling back to the brand
 plate otherwise (see `docs/references/cuberto/NOTES.md`'s two-tier-showreel
 mapping). The schema and render path are live; no project has `media` set
-yet — all 4 still render the brand-mark plate, unchanged. Adding real
+yet — all 3 still render the brand-mark plate, unchanged. Adding real
 capture for any of them is now a pure content edit to `content/maco.ts`, no
 further code change needed.
 
@@ -65,9 +65,9 @@ further code change needed.
   recording or screenshot of the actual PWA — HeadGreen's brand mark is not
   a substitute and was flagged in `AI_HANDOFF.md` as part of what made the
   earlier PRODUCTS compositing bug read so badly.
-- **The 4 client projects**: asset-blocked, same status as
+- **The 3 client projects**: asset-blocked, same status as
   `docs/references/cuberto/NOTES.md` already records for WORK's hover-reveal
-  cards. No real capture exists for any of Ananta Nethralaya, Al Afzah,
+  cards. No real capture exists for any of Al Afzah,
   Soorath Autos, or HeadGreen's product UI — only their brand marks. Closing
   this needs either real screen capture (matching Bridge's treatment) or an
   explicit decision that brand-mark plates are the permanent design for

@@ -92,7 +92,6 @@ Hosting: not yet decided — see `ROADMAP.md`. Don't pick or configure a host wi
 
 Real completed MaCo projects — do not invent metrics, testimonials, or claims beyond what's in `content/maco.ts`:
 
-- Ananta Nethralaya — eye clinic — https://www.anantanethralaya.org/
 - Al Afzah — Qatar construction company — https://www.al-afzahgroup.com/
 - Soorath Autos — used-car dealership — https://www.soorathautos.in/
 - HeadGreen — EV fleet / corporate EV cab service, Kochi — https://headgreen.in/

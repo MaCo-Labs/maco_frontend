@@ -241,7 +241,7 @@ export const services: Service[] = [
           "Content planning tied to launches and campaign moments, on-brand asset production, and plain reach and engagement reporting without vanity framing.",
       },
     ],
-    evidence: ["ananta-nethralaya", "al-afzah", "soorath-autos", "headgreen", "ozone"],
+    evidence: ["al-afzah", "soorath-autos", "headgreen", "ozone"],
     seo_title: "Website Development, E-commerce & Branding | MaCo, Kochi",
     seo_description:
       "Website design and development, e-commerce, branding and social media management from MaCo in Kochi, for businesses in India and the Middle East.",
@@ -250,42 +250,8 @@ export const services: Service[] = [
 
 export const projects: Project[] = [
   {
-    slug: "ananta-nethralaya",
-    index: "01",
-    title: "Ananta Nethralaya",
-    client: "Ananta Nethralaya",
-    sector: "Healthcare — Ophthalmology",
-    year: "—",
-    short_description: "Website for an eye clinic.",
-    challenge:
-      "A clinic needs a public face that answers practical questions first: what is treated here, by whom, and how does a patient reach the clinic.",
-    solution:
-      "A clear, calm website structured around treatments, practitioners and contact routes, with content the clinic can update itself.",
-    results:
-      "The clinic's services and contact details are presented in one authoritative, maintainable place.",
-    external_url: "https://www.anantanethralaya.org/",
-    technologies: ["Web", "CMS", "Responsive"],
-    services: ["digital-solutions"],
-    seo_title: "Eye Clinic Website: Ananta Nethralaya Case Study | MaCo",
-    seo_description:
-      "How MaCo designed and built the website for Ananta Nethralaya, an eye clinic: the challenge, the solution and the outcome.",
-    brand: { src: "/media/brand/ananta.webp", alt: "Ananta Nethralaya", width: 640, height: 639 },
-    media: {
-      poster: "/media/work/ananta-nethralaya/1.webp",
-      alt: "Ananta Nethralaya — the eye clinic's website, live",
-      width: 1400,
-      height: 662,
-    },
-    gallery: [
-      "/media/work/ananta-nethralaya/1.webp",
-      "/media/work/ananta-nethralaya/2.webp",
-      "/media/work/ananta-nethralaya/3.webp",
-      "/media/work/ananta-nethralaya/4.webp",
-    ],
-  },
-  {
     slug: "al-afzah",
-    index: "02",
+    index: "01",
     title: "Al Afzah",
     client: "Al Afzah Group WLL",
     sector: "Construction — Qatar",
@@ -324,7 +290,7 @@ export const projects: Project[] = [
   },
   {
     slug: "soorath-autos",
-    index: "03",
+    index: "02",
     title: "Soorath Autos",
     client: "Soorath Autos",
     sector: "Automotive retail",
@@ -358,7 +324,7 @@ export const projects: Project[] = [
   },
   {
     slug: "headgreen",
-    index: "04",
+    index: "03",
     title: "HeadGreen",
     client: "HeadGreen",
     sector: "Corporate EV mobility — Kochi",
@@ -392,7 +358,7 @@ export const projects: Project[] = [
   },
   {
     slug: "ozone",
-    index: "05",
+    index: "04",
     title: "Ozone",
     client: "Ozone Fitout & Contracting W.L.L.",
     sector: "Interior fit-out & contracting",
@@ -651,14 +617,6 @@ export interface Client {
 }
 
 export const clients: Client[] = [
-  {
-    name: "Ananta Nethralaya",
-    slug: "ananta-nethralaya",
-    industry: "Healthcare",
-    website: "https://www.anantanethralaya.org/",
-    work: ["ananta-nethralaya"],
-    brand: { src: "/media/brand/ananta.webp", alt: "Ananta Nethralaya", width: 640, height: 639 },
-  },
   {
     name: "Al Afzah Group WLL",
     // Was "al-afzah-group" — didn't match the project slug "al-afzah"

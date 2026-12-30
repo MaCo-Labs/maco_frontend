@@ -11,13 +11,13 @@ export const Route = createFileRoute("/work/")({
       {
         name: "description",
         content:
-          "Case studies from MaCo in Kochi: websites and brand work for Ananta Nethralaya, Al Afzah Group, Soorath Autos, HeadGreen and Ozone Fitout & Contracting.",
+          "Case studies from MaCo in Kochi: websites and brand work for Al Afzah Group, Soorath Autos, HeadGreen and Ozone Fitout & Contracting.",
       },
       { property: "og:title", content: "Work — MaCo" },
       {
         property: "og:description",
         content:
-          "Real client work across healthcare, construction, automotive retail, EV mobility and interior fit-out.",
+          "Real client work across construction, automotive retail, EV mobility and interior fit-out.",
       },
       { property: "og:url", content: absoluteUrl("/work") },
       {
@@ -40,9 +40,9 @@ function WorkIndex() {
           <p className="label lg:col-span-3">Index / Client work</p>
           <div className="lg:col-span-9">
             <LineReveal as="h1" className="display-lg max-w-3xl">
-              Five clients.
+              Four clients.
               <br />
-              <span style={{ color: "var(--muted)" }}>Five different problems.</span>
+              <span style={{ color: "var(--muted)" }}>Four different problems.</span>
             </LineReveal>
             <p className="mt-8 max-w-xl text-muted">
               Websites, operational platforms and a corporate brochure. A closer look at the work we

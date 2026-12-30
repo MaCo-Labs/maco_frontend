@@ -11,14 +11,6 @@ import "./studio.css";
 
 const websiteExamples = [
   {
-    title: "Ananta Nethralaya",
-    note: "A digital home for an eye clinic",
-    src: "/media/work/ananta-nethralaya/1.webp",
-    url: "anantanethralaya.org",
-    to: "/work/$slug",
-    slug: "ananta-nethralaya",
-  },
-  {
     title: "Al Afzah",
     note: "A website for a Qatar-based construction company",
     src: "/media/work/al-afzah/1.webp",

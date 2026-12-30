@@ -18,7 +18,7 @@ export const Route = createFileRoute("/clients")({
       {
         name: "description",
         content:
-          "Ananta Nethralaya, Al Afzah Group WLL, Soorath Autos, HeadGreen and Ozone Fitout & Contracting — the organisations behind MaCo's delivered work.",
+          "Al Afzah Group WLL, Soorath Autos, HeadGreen and Ozone Fitout & Contracting — the organisations behind MaCo's delivered work.",
       },
       { property: "og:title", content: "Clients — MaCo" },
       {

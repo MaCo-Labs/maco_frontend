@@ -534,15 +534,14 @@ Source: `frontend/src/content/maco.ts` (mirrors the DRF schema). This is the onl
 1. **Business Software** — `business-software` — Task Management, CRM, Custom Software
 2. **Digital Solutions** — `digital-solutions` — Websites, E-commerce, Branding and Design, Social Media Management
 
-### Projects / selected work (5)
+### Projects / selected work (4)
 
-1. **Ananta Nethralaya** — eye clinic website — `ananta-nethralaya`
-2. **Al Afzah** — Qatar construction company website — `al-afzah`
-3. **Soorath Autos** — used-car dealership website — `soorath-autos`
-4. **HeadGreen** — EV fleet/cab service (Kochi) website — `headgreen`
-5. **Ozone Fitout & Contracting W.L.L.** — 16-page corporate brochure design (print, not a website) — `ozone` (added 2026-09-05)
+1. **Al Afzah** — Qatar construction company website — `al-afzah`
+2. **Soorath Autos** — used-car dealership website — `soorath-autos`
+3. **HeadGreen** — EV fleet/cab service (Kochi) website — `headgreen`
+4. **Ozone Fitout & Contracting W.L.L.** — 16-page corporate brochure design (print, not a website) — `ozone` (added 2026-09-05)
 
-The first four carry a real `media.poster` + `gallery: string[]` (3-5 real
+The first three carry a real `media.poster` + `gallery: string[]` (3-5 real
 screenshots of the live site each, `public/media/work/<slug>/`) — see §4's
 2026-09-04 adopt/reject entry and §10's SUMMARY notes for how these render.
 Ozone has neither (no live site to screenshot) and falls back to its `brand`
@@ -565,9 +564,9 @@ deliberate distinction everywhere, not a silently missing link.
 1. **Driver's Diary** — PWA/platform for HeadGreen ops (attendance, rides, payroll, docs, reporting) — `drivers-diary` — now has a real on-device screen recording (`screen` field, rendered in `PhoneMockup`) plus a `brand` logo, in addition to its existing brand-plate `media` fallback
 2. **Bridge** — MaCo's own SaaS/PWA + desktop task/project platform — `bridge` — gets the strongest treatment (EVIDENCE section + first PRODUCTS card, the only real video footage on the site until Driver's Diary's screen recording, above)
 
-### Clients (5 — names only)
+### Clients (4 — names only)
 
-Ananta Nethralaya (Healthcare) · Al Afzah Group WLL (Construction) · Soorath Autos (Automotive retail) · HeadGreen (EV mobility) · Ozone Fitout & Contracting W.L.L. (Interior fit-out & contracting, added 2026-09-05)
+Al Afzah Group WLL (Construction) · Soorath Autos (Automotive retail) · HeadGreen (EV mobility) · Ozone Fitout & Contracting W.L.L. (Interior fit-out & contracting, added 2026-09-05)
 
 `Client.website` is optional for the same reason as `Project.external_url`
 above — Ozone has no live site, `clients.tsx` guards the link. Soorath

@@ -7,12 +7,12 @@
  *
  * Produces, into frontend/public/media/:
  *   bridge/capture.webm  bridge/capture.mp4  bridge/poster.jpg  bridge/poster.avif
- *   brand/ananta.webp  brand/al-afzah.webp  brand/soorath.webp
+ *   brand/al-afzah.webp  brand/soorath.webp
  *   brand/headgreen.webp  brand/bridge.webp  brand/drivers-diary.webp
  *
  * See HOMEPAGE_REDESIGN_PLAN.md / the "Real Media, Density & Motion" plan
- * for why each source needs the treatment it gets here (baked-in mattes
- * on Ananta/Bridge, oversized originals, the video trim window).
+ * for why each source needs the treatment it gets here (baked-in matte
+ * on Bridge, oversized originals, the video trim window).
  */
 import { existsSync, mkdirSync, statSync } from "node:fs";
 import { execFileSync } from "node:child_process";
@@ -199,13 +199,12 @@ run(
 );
 
 // ---------------------------------------------------------------------
-// 2. Client / product logos. Two sources bake in an opaque matte and
-//    need a luma key before resizing; the rest just need resizing +
+// 2. Client / product logos. One source bakes in an opaque matte and
+//    needs a luma key before resizing; the rest just need resizing +
 //    WebP re-encoding (they're wildly oversized for UI use).
 // ---------------------------------------------------------------------
 const brandJobs = [
   // [source filename in public/, output name, target long-edge px, keying]
-  { src: "Ananta Nethralaya.png", out: "ananta.webp", w: 640, key: "black" },
   { src: "Bridge.png", out: "bridge.webp", w: 640, key: "white" },
   { src: "Al-Afzah.png", out: "al-afzah.webp", w: 500 },
   { src: "Soorath Autos.png", out: "soorath.webp", w: 500 },
@@ -222,11 +221,7 @@ for (const job of brandJobs) {
   const outPath = path.join(outBrand, job.out);
 
   let vf;
-  if (job.key === "black") {
-    // Proportional luma key: treat near-black as transparent, keep
-    // partial alpha at the anti-aliased edge instead of a hard cut.
-    vf = `format=rgba,colorkey=0x000000:0.22:0.12,scale=${job.w}:-1`;
-  } else if (job.key === "white") {
+  if (job.key === "white") {
     vf = `format=rgba,colorkey=0xffffff:0.16:0.10,scale=${job.w}:-1`;
   } else {
     vf = `scale=${job.w}:-1`;

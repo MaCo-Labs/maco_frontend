@@ -23,7 +23,7 @@ export const Route = createFileRoute("/")({
       {
         property: "og:description",
         content:
-          "Custom software, websites and long-term support. Work includes Ananta Nethralaya, Al Afzah, Soorath Autos and HeadGreen, plus our own product, Bridge.",
+          "Custom software, websites and long-term support. Work includes Al Afzah, Soorath Autos and HeadGreen, plus our own product, Bridge.",
       },
       { property: "og:url", content: SITE_URL },
     ],
@@ -33,7 +33,7 @@ export const Route = createFileRoute("/")({
       {
         rel: "preload",
         as: "image",
-        href: "/media/work/ananta-nethralaya/1.webp",
+        href: "/media/work/al-afzah/1.webp",
         fetchPriority: "high",
       },
     ],

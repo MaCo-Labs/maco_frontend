@@ -306,8 +306,7 @@ browser hit was very likely that broken instance. Killed every `node.exe`
 process and confirmed a single clean server serves the section correctly
 — no code fix needed. A following scroll-smoothness pass (real
 `mouse.wheel()` events, not `window.scrollTo`, down and back up on `/`,
-`/about`, `/services/business-software`, `/work/ananta-nethralaya`,
-`/products/bridge`) found zero console errors, zero stuck
+`/about`, `/services/business-software`, `/products/bridge`) found zero console errors, zero stuck
 `ScrollTrigger` pin-spacers, and visually clean section transitions at 5
 scroll depths on the homepage.
 
